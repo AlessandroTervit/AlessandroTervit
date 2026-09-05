@@ -1,7 +1,7 @@
 #### general info:
 - name:‏‏‎‎ Alessandro Tervit
 - nationalities: 󠁧AT / UK
-- age:‎  19
+- age:‎  20
 - school: ‎‏‏‎IT HTL-Rennweg Web Development
   
 #### favourite IDEs:
@@ -14,6 +14,4 @@
 ‎‎‎‎‎
 
 ‎
-##### currently studying:
-Media development at TFCITD
 > being taught by someone who understands what theyre saying even if its a complicated topic is easy
